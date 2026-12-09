@@ -9,6 +9,13 @@
     "size": 219687380,
     "sha256": "05c5ae7e5cad39290ff2fa5fe8cdde2ec664138d08be8377039e864844847ae1"
   },
+  "windows": {
+    "version": "0.9.0-beta.2",
+    "url": "https://github.com/GraceDesignProAudio/m701-desktop-releases/releases/download/v0.9.0-beta.2/m701-Desktop-Setup-0.9.0-beta.2.exe",
+    "file": "m701-Desktop-Setup-0.9.0-beta.2.exe",
+    "size": 123508976,
+    "sha256": "2c24dafb1f9d1cbe1c19704f92b73f2839fa51a8d8d8acb6ca8dd3bcda52c98b"
+  },
   "linux": {
     "version": "0.9.0-beta.2",
     "url": "https://github.com/GraceDesignProAudio/m701-desktop-releases/releases/download/v0.9.0-beta.2/m701-desktop-0.9.0-beta.2-x86_64.AppImage",
