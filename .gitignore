@@ -1,0 +1,7 @@
+# The app files go on the releases, not in the repository.
+*.zip
+*.dmg
+*.exe
+*.AppImage
+*.deb
+*.blockmap
