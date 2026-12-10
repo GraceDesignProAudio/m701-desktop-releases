@@ -26,8 +26,9 @@ The app files are attached to the releases, never committed (see `.gitignore`).
 
 1. Set the version in electron-m701's `package.json`, then build and sign on each computer (its README,
    "Package").
-2. On each computer, write that platform's entry into `latest.json`, in the electron-m701 folder:
-   `node scripts/release-manifest.mjs --releases ../m701-desktop-releases --notes notes.md`
+2. Write the release notes as `notes/<version>.md` here (one per version, kept with the releases). On each
+   computer, write that platform's entry into `latest.json`, in the electron-m701 folder:
+   `node scripts/release-manifest.mjs --releases ../m701-desktop-releases --notes ../m701-desktop-releases/notes/<version>.md`
    It keeps the other platforms' entries and prints the `gh` commands for the next two steps.
 3. Make the release `v<version>` here (mark betas as pre-releases), with the files **without renaming
    them**: the `.zip` and `.dmg` (macOS), the Setup `.exe` (Windows), the `.AppImage` and `.deb` (Linux).
