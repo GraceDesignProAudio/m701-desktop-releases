@@ -5,3 +5,4 @@
 *.AppImage
 *.deb
 *.blockmap
+.DS_Store
