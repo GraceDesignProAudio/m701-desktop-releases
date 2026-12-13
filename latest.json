@@ -1,26 +1,26 @@
 {
-  "version": "0.9.0-beta.2",
-  "released": "2026-12-09",
-  "notes": "m701 Desktop 0.9.0-beta.2\n\n- The app now updates itself: \"App update\" at the foot of the sidebar, or Help › Check for Updates…\n- Console › All units: every m701 at once (preamps, converters, cue mixes, configuration)\n- Unit IDs: preamp, ADC, DAC and line input numbers run on from unit to unit\n- Slot names, and workflow and preset notes\n- Cue mixers: Copy to… other cues, and stereo-linked cue inputs\n- Routing asks before replacing a route; routed outputs show green\n- GraceNet wordmark in the sidebar",
+  "version": "0.9.1-beta.2",
+  "released": "2026-12-13",
+  "notes": "m701 Desktop 0.9.1-beta.2\n\n- Ext. Control: MIDI and OSC are now tabs of one section, with a new Pyramix tab\n- Pyramix: Merging Pyramix controls m701 and m108 preamps (gain, +48V, polarity, pad) from its mixer strips, over a Dante card's AES67 streams\n- Stream Deck: the m701 plugin comes with the app. Install it, or save the file, from Ext. Control › OSC. Keys and knobs for monitor control, meters, preamps, cues, presets and the clock\n- The app keeps running in the tray (macOS: the menu bar) when its window is closed, so MIDI, OSC, Stream Deck and Pyramix keep working. Turn it off in the Window menu\n- Monitor control runs from one computer at a time per m701; another computer shows it read-only and can request control\n- Monitor: 2.1 and 2.2 speaker layouts, and solo and mute per speaker (the picked speakers follow the Solo / Mute switch)\n- Meters: an All tab, with inputs and outputs on one page; K-18 and K-16 scales\n- Workflows: New, Copy, Rename, Delete, Import, Export and Save as… in Console › Configuration\n- Routing asks before taking a speaker out of monitor control, even one in a set that isn't playing\n- OSC: meters at 30 a second (m701 sources, monitor speakers Pre or Post, m108 inputs), the clock's rate and lock, solo one speaker at a time, and talkback that latches on a tap\n- Windows: File, Edit, View, Window and Help in the title bar; the installer opens the firewall for Pyramix (UDP 50040–50041 and 9875)\n- Mono cue mixers have no pan control\n- Electron 45.7.0 and other updated components, with their security fixes\n- Fixes: routing sources stay visible when scrolled right; m108 group offsets hold through quick moves; grouped gain no longer slows near the bottom; overs on the Post meters clear; typing in dialog fields no longer loses focus; smoother monitor knob; OSC meters at full rate on Windows",
   "macos": {
-    "version": "0.9.0-beta.2",
-    "url": "https://github.com/GraceDesignProAudio/m701-desktop-releases/releases/download/v0.9.0-beta.2/m701-Desktop-0.9.0-beta.2-mac.zip",
-    "file": "m701-Desktop-0.9.0-beta.2-mac.zip",
-    "size": 219687380,
-    "sha256": "05c5ae7e5cad39290ff2fa5fe8cdde2ec664138d08be8377039e864844847ae1"
+    "version": "0.9.1-beta.2",
+    "url": "https://github.com/GraceDesignProAudio/m701-desktop-releases/releases/download/v0.9.1-beta.2/m701-Desktop-0.9.1-beta.2-mac.zip",
+    "file": "m701-Desktop-0.9.1-beta.2-mac.zip",
+    "size": 220169155,
+    "sha256": "b75708bcf33801f891e659900f46e8091c511dfcb8ad27e14ab8ec30bd1c0fca"
   },
   "windows": {
-    "version": "0.9.0-beta.2",
-    "url": "https://github.com/GraceDesignProAudio/m701-desktop-releases/releases/download/v0.9.0-beta.2/m701-Desktop-Setup-0.9.0-beta.2.exe",
-    "file": "m701-Desktop-Setup-0.9.0-beta.2.exe",
-    "size": 123508976,
-    "sha256": "2c24dafb1f9d1cbe1c19704f92b73f2839fa51a8d8d8acb6ca8dd3bcda52c98b"
+    "version": "0.9.1-beta.2",
+    "url": "https://github.com/GraceDesignProAudio/m701-desktop-releases/releases/download/v0.9.1-beta.2/m701-Desktop-Setup-0.9.1-beta.2.exe",
+    "file": "m701-Desktop-Setup-0.9.1-beta.2.exe",
+    "size": 123812400,
+    "sha256": "39bad5a8c54825d6c9dd2015c68ccdcf3834585ba3c811275b763314df594cd4"
   },
   "linux": {
-    "version": "0.9.0-beta.2",
-    "url": "https://github.com/GraceDesignProAudio/m701-desktop-releases/releases/download/v0.9.0-beta.2/m701-desktop-0.9.0-beta.2-x86_64.AppImage",
-    "file": "m701-desktop-0.9.0-beta.2-x86_64.AppImage",
-    "size": 128372675,
-    "sha256": "14251a7fa1599635712f434aac62a823967ff43192c546e664800a59b328046d"
+    "version": "0.9.1-beta.2",
+    "url": "https://github.com/GraceDesignProAudio/m701-desktop-releases/releases/download/v0.9.1-beta.2/m701-desktop-0.9.1-beta.2-x86_64.AppImage",
+    "file": "m701-desktop-0.9.1-beta.2-x86_64.AppImage",
+    "size": 128651284,
+    "sha256": "4c3d0782bf80ff4171d53d7d9858ccec3d07b365b83c9ca7c0bbbdf20fda8504"
   }
 }
