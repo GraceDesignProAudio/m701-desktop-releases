@@ -1,26 +1,26 @@
 {
-  "version": "0.9.1-beta.2",
-  "released": "2026-12-13",
-  "notes": "m701 Desktop 0.9.1-beta.2\n\n- Ext. Control: MIDI and OSC are now tabs of one section, with a new Pyramix tab\n- Pyramix: Merging Pyramix controls m701 and m108 preamps (gain, +48V, polarity, pad) from its mixer strips, over a Dante card's AES67 streams\n- Stream Deck: the m701 plugin comes with the app. Install it, or save the file, from Ext. Control › OSC. Keys and knobs for monitor control, meters, preamps, cues, presets and the clock\n- The app keeps running in the tray (macOS: the menu bar) when its window is closed, so MIDI, OSC, Stream Deck and Pyramix keep working. Turn it off in the Window menu\n- Monitor control runs from one computer at a time per m701; another computer shows it read-only and can request control\n- Monitor: 2.1 and 2.2 speaker layouts, and solo and mute per speaker (the picked speakers follow the Solo / Mute switch)\n- Meters: an All tab, with inputs and outputs on one page; K-18 and K-16 scales\n- Workflows: New, Copy, Rename, Delete, Import, Export and Save as… in Console › Configuration\n- Routing asks before taking a speaker out of monitor control, even one in a set that isn't playing\n- OSC: meters at 30 a second (m701 sources, monitor speakers Pre or Post, m108 inputs), the clock's rate and lock, solo one speaker at a time, and talkback that latches on a tap\n- Windows: File, Edit, View, Window and Help in the title bar; the installer opens the firewall for Pyramix (UDP 50040–50041 and 9875)\n- Mono cue mixers have no pan control\n- Electron 45.7.0 and other updated components, with their security fixes\n- Fixes: routing sources stay visible when scrolled right; m108 group offsets hold through quick moves; grouped gain no longer slows near the bottom; overs on the Post meters clear; typing in dialog fields no longer loses focus; smoother monitor knob; OSC meters at full rate on Windows",
+  "version": "0.9.2-beta.2",
+  "released": "2026-12-15",
+  "notes": "m701 Desktop 0.9.2-beta.2\n\n- Monitor control makes its own cue mixers (Monitor L, R, …) when turned on, asking first if others must go to make room, and removes them when turned off\n- Monitor inputs in the other cue mixers: routed channels start muted, at the downmix levels, panned and linked as pairs; removing an input unroutes and unmutes it\n- Monitor: Mon > Cue sends the playing input to the headphone cue mixers, and puts their mutes back when turned off\n- Monitor: the volume follows a speaker cue master moved anywhere else, so recalling a preset brings back its monitor level\n- Monitor: 2.1 and 2.2 layouts, solo and mute per speaker, and the speaker meter as Bar, VU or Both\n- Meters: K-18 and K-16 scales; the speaker meter Pre or Post\n- Cue mixers numbered as the m701 numbers them (the first is Cue 1); MIDI/OSC mappings move with them\n- Menus: File for presets (New, Open, Save, Save As, Import, Export), Snapshots (recall, store, name, undo), Window › Always on Top and Start with the Computer\n- The title bar shows the active preset and snapshot; on Windows a pin keeps the window on top\n- Snapshots can be named\n- Keeps running in the tray when the window is closed\n- Stream Deck plugin 0.5.0 bundled: install it from Ext. Control › OSC; new Snapshot and Mon > Cue keys, more meters and readouts\n- OSC: meters at 30 a second (m108 inputs and speakers too), snapshots, the clock's rate and lock, per-speaker solo, latching talkback\n- Pyramix: Pad off goes to 2 dB; the Windows installer opens the firewall for Pyramix\n- Knobs hold the cursor still while dragging; the app checks for updates when it starts\n- Fixes: preset recall restores the monitor level; monitor control no longer pauses when a cue master is moved by hand; removed monitor inputs no longer stay routed; Linux AppImage opens under Wayland",
   "macos": {
-    "version": "0.9.1-beta.2",
-    "url": "https://github.com/GraceDesignProAudio/m701-desktop-releases/releases/download/v0.9.1-beta.2/m701-Desktop-0.9.1-beta.2-mac.zip",
-    "file": "m701-Desktop-0.9.1-beta.2-mac.zip",
-    "size": 220169155,
-    "sha256": "b75708bcf33801f891e659900f46e8091c511dfcb8ad27e14ab8ec30bd1c0fca"
+    "version": "0.9.2-beta.2",
+    "url": "https://github.com/GraceDesignProAudio/m701-desktop-releases/releases/download/v0.9.2-beta.2/m701-Desktop-0.9.2-beta.2-mac.zip",
+    "file": "m701-Desktop-0.9.2-beta.2-mac.zip",
+    "size": 220202077,
+    "sha256": "e503c65a1977a94493248c4f4907398c6061c5282e055055a101695fa124b19a"
   },
   "windows": {
-    "version": "0.9.1-beta.2",
-    "url": "https://github.com/GraceDesignProAudio/m701-desktop-releases/releases/download/v0.9.1-beta.2/m701-Desktop-Setup-0.9.1-beta.2.exe",
-    "file": "m701-Desktop-Setup-0.9.1-beta.2.exe",
-    "size": 123812400,
-    "sha256": "39bad5a8c54825d6c9dd2015c68ccdcf3834585ba3c811275b763314df594cd4"
+    "version": "0.9.2-beta.2",
+    "url": "https://github.com/GraceDesignProAudio/m701-desktop-releases/releases/download/v0.9.2-beta.2/m701-Desktop-Setup-0.9.2-beta.2.exe",
+    "file": "m701-Desktop-Setup-0.9.2-beta.2.exe",
+    "size": 123840920,
+    "sha256": "0e41b709d7edddb4adbfc8524f3aceab466c201ad7131f97bb638cb6bce0e533"
   },
   "linux": {
-    "version": "0.9.1-beta.2",
-    "url": "https://github.com/GraceDesignProAudio/m701-desktop-releases/releases/download/v0.9.1-beta.2/m701-desktop-0.9.1-beta.2-x86_64.AppImage",
-    "file": "m701-desktop-0.9.1-beta.2-x86_64.AppImage",
-    "size": 128651284,
-    "sha256": "4c3d0782bf80ff4171d53d7d9858ccec3d07b365b83c9ca7c0bbbdf20fda8504"
+    "version": "0.9.2-beta.2",
+    "url": "https://github.com/GraceDesignProAudio/m701-desktop-releases/releases/download/v0.9.2-beta.2/m701-desktop-0.9.2-beta.2-x86_64.AppImage",
+    "file": "m701-desktop-0.9.2-beta.2-x86_64.AppImage",
+    "size": 128684188,
+    "sha256": "55061bc9a368e4692931f37a892967ddf17d6b2e163eba36439b8efc77d32bca"
   }
 }
